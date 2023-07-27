@@ -1,16 +1,3 @@
-// module.exports = {
-//     aws_table_name: "nodeTest",
-//     aws_local_config: {
-//         region: "local",
-//         endpoint: "http://localhost:3000"
-//     },
-//     aws_remote_config: {
-//         accessKeyId: "",
-//         secretAccessKey: "",
-//         region: "us-east-1"
-//     }
-// };
-
 const aws_table_name = "nodeTest";
 const aws_local_config = {
     region: "local",
